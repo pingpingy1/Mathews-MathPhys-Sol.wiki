@@ -16,9 +16,15 @@ For future reference and to maintain the coherency of the solution manual, I her
    * The $2\pi$ factor is equally distributed: $\hat{f}(k) = \int_{-\infty}^\infty \frac{dx}{\sqrt{2\pi}} f(x) e^{-ikx}$, $f(x) = \int_{-\infty}^\infty \frac{dk}{\sqrt{2\pi}} \hat{f}(k) e^{ikx}$
 * First-order quantifiers ($\forall$, $\exists$) should appear inside parentheses, along with their binding variables and any conditions imposed on the variables. eg) $(\forall n \in \mathbb{N})$ $a_n \geq 0$
 * Use of `\cdot` ($\cdot$) to denote multiplication of real numbers must be in order to show a clear separation of the terms.
-* To define variables, either textually express the intention (eg) using the keyword "let") XOR with the symbol $:=$.
+* <del>To define variables, either textually express the intention (eg) using the keyword "let") XOR with the symbol $:=$.</del>
+* If the left-hand side is the only newly-defined variable, then use the $:=$ symbol; otherwise, use textual indications.
+    * eg) Let $v := x^3$. Suppose $\mathcal{L} u_n = \lambda_n u_n$.
+    * Even in the former case, textual indications such as "let" or "suppose" are preferred if possible.
 
 ## $\LaTeX$ Formatting
 
 * When solving problems with subproblems, use the `enumerate` environment with the options `[wide, labelindent = 0pt, label = (\alph*)]`.
   * Do not artificially insert a line break between the problem number and the subproblem label, nor between the subproblem label and the actual solution.
+* Draw contour integrals using TikZ. Create new diagrams only when new ones are needed; that is, reuse them as much as possible.
+  * The captions of the diagrams must enumerate all problems where it is used, but its label should only show the first problem.
+* Line breaks must be performed with semantic considerations. Every sentence must end with a line break, and mid-sentence breaks must occur where the two parts have a definite semantic separation between them.
