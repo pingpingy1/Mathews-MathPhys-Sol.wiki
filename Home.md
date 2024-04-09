@@ -18,8 +18,13 @@ For future reference and to maintain the coherency of the solution manual, I her
 * Use of `\cdot` ($\cdot$) to denote multiplication of real numbers must be in order to show a clear separation of the terms.
 * <del>To define variables, either textually express the intention (eg) using the keyword "let") XOR with the symbol $:=$.</del>
 * If the left-hand side is the only newly-defined variable, then use the $:=$ symbol; otherwise, use textual indications.
-    * eg) Let $v := x^3$. Suppose $\mathcal{L} u_n = \lambda_n u_n$.
-    * Even in the former case, textual indications such as "let" or "suppose" are preferred if possible.
+   * eg) Let $v := x^3$. Suppose $\mathcal{L} u_n = \lambda_n u_n$.
+   * Even in the former case, textual indications such as "let" or "suppose" are preferred if possible.
+* Use the following coordinate system conventions:
+   * Polar coordinates: $(r, \theta)$
+   * Cylindrical coordinates: $(\rho, \theta, z)$
+   * Spherical coordinates: $(r, \phi, \theta)$
+      * The reversed roles of $\theta$ in the cylindrical and spherical coordinates are confusing, but this is how they are used in the textbook, so following it seems to be the best approach.
 
 ## $\LaTeX$ Formatting
 
